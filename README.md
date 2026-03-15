@@ -1,0 +1,1 @@
+# Proiect-n-OrCAD-Circuit-electronic-pentru-m-surarea-temepraturii-
